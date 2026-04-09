@@ -1,0 +1,21 @@
+# Go build files
+*.exe
+*.dll
+*.so
+*.dylib
+
+# SQLite database
+books.db
+*.db
+
+# Editor files
+*.swp
+*.tmp
+*.log
+
+# Dependency directory
+vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
